@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theam.css">
+    <link rel="shortcut icon" href="data:image/png;base64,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" type="image/x-icon">
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <H1>Calculator</H1>
+            <div class="display">
+               <input type="text" readonly maxlength="10">
+            </div>
+            <div class="buttons">
+
+                <button id="AC">AC</button>
+                <button id="CE">CE</button>
+                <button id="plmi">+/-</button>
+                <button value="/" class="btn">/</button>
+
+                <button value="7" class="btn">7</button>
+                <button value="8" class="btn">8</button>
+                <button value="9" class="btn">9</button>
+                <button value="*" class="btn">*</button>
+
+                <button value="4" class="btn">4</button>
+                <button value="5" class="btn">5</button>
+                <button value="6" class="btn">6</button>
+                <button value="-" class="btn">-</button>
+
+                <button value="1" class="btn">1</button>
+                <button value="2" class="btn">2</button>
+                <button value="3" class="btn">3</button>
+                <button value="+" class="btn">+</button>
+
+                <button  value="00" class="btn">00</button>
+                <button  value="0" class="btn">0</button>
+                <button  value="." class="btn">.</button>
+                <button id="equal">=</button>
+
+
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>Thanks for see my mini Calculator project </p>
+        <h2>Made by Kargatiya Mayur</h2>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
